@@ -1,45 +1,88 @@
-<h1 align="center">Hi 👋, I'm kaushal gohil</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<a href="https://github.com/devxb/gitanimals">
-<img
-  src="https://render.gitanimals.org/farms/FRONTEND-DEV-KAUSHAL"
-  width="600"
-  height="300"
-/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=220&section=header&text=Hi%20there,%20I'm%20Kaushal%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20@%20AppGambit&descAlignY=55&descSize=18" width="100%"/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=frontend-dev-kaushal&label=Profile%20views&color=0e75b6&style=flat" alt="frontend-dev-kaushal" /> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MySQL+%7C+Sequelize;Bridging+Legacy+AngularJS+%26+Modern+React;Exploring+SQL+%2B+AI-driven+Dev+Workflows" alt="Typing SVG" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=frontend-dev-kaushal" alt="frontend-dev-kaushal" /></a> </p>
+</div>
 
-<p align="left"> <a href="https://twitter.com/i_kaushal_gohil" target="blank"><img src="https://img.shields.io/twitter/follow/i_kaushal_gohil?logo=twitter&style=for-the-badge" alt="i_kaushal_gohil" /></a> </p>
-
-- 🌱 I’m currently learning **SQL**
-
-- 💬 Ask me about **react,angular, node, html, css, node**
-
-- 📫 How to reach me **gohilkaushal16@gmail.com**
-
-- ⚡ Fun fact **I think i am funny and dedicated**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/i_kaushal_gohil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="i_kaushal_gohil" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/kaushal gohil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kaushal gohil" height="30" width="40" /></a>
-<a href="https://fb.com/kaushal gohil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="kaushal gohil" height="30" width="40" /></a>
-<a href="https://instagram.com/i_kaushal_gohil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itz_kaushal_gohil" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=frontend-dev-kaushal&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="profile views"/>
+  <a href="https://twitter.com/i_kaushal_gohil"><img src="https://img.shields.io/twitter/follow/i_kaushal_gohil?logo=twitter&style=for-the-badge&color=0EA5E9" alt="twitter"/></a>
+  <a href="mailto:gohilkaushal16@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=frontend-dev-kaushal&show_icons=true&locale=en&layout=compact" alt="frontend-dev-kaushal" /></p>
+### 🚀 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=frontend-dev-kaushal&" alt="frontend-dev-kaushal" /></p>
+```yaml
+role: Full Stack Developer @ AppGambit
+scope:
+  frontend: [React, AngularJS]
+  backend:  [Node.js, Sequelize, MySQL]
+  devops:   [Deployment Pipelines, Branch Management]
+  al:       [RAG, skills, MCP]
+currently_learning: DSA
+interests:
+  - AI tools, agents & productivity automation
+  - System design & DSA
+  - Structured decision-making frameworks
+  - Building sellable SaaS products
+fun_fact: "I think I'm funny and dedicated 😄"
+```
 
-###
+<div align="center">
+<img src="https://render.gitanimals.org/farms/FRONTEND-DEV-KAUSHAL" width="600" height="300" alt="gitanimals farm"/>
+</div>
 
-<img src="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/snake.svg" alt="Snake animation" />
+---
 
-###
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,angular,nodejs,express,mysql,mongodb,js,ts,html,css,sass,tailwind,bootstrap,figma,git,firebase&perline=8" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/frontend-dev-kaushal?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="followers"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/frontend-dev-kaushal&label=Public%20Repos&query=$.public_repos&color=0EA5E9&style=for-the-badge&logo=github" alt="public repos"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/frontend-dev-kaushal&label=Public%20Gists&query=$.public_gists&color=6366f1&style=for-the-badge&logo=github" alt="public gists"/>
+</p>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=frontend-dev-kaushal&theme=tokyonight&hide_border=true" width="60%"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frontend-dev-kaushal&theme=tokyo-night&hide_border=true" width="90%"/>
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/github-snake.svg" width="90%"/>
+</picture>
+</div>
+
+---
+
+### 🌐 Connect with Me
+
+<p align="center">
+  <a href="https://twitter.com/i_kaushal_gohil" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/kaushal-gohil" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://instagram.com/i_kaushal_gohil" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://fb.com/kaushal.gohil" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%"/>
