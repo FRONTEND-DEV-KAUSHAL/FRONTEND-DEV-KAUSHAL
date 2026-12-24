@@ -1,88 +1,28 @@
-<div align="center">
+<a href="https://www.0xkaushal.dev/"><img src="https://www.0xkaushal.dev/images/card-portfolio.jpg" alt="Kaushal Gohil, full stack developer in Surat, Gujarat. Visit 0xkaushal.dev" width="100%"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=220&section=header&text=Hi%20there,%20I'm%20Kaushal%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20@%20AppGambit&descAlignY=55&descSize=18" width="100%"/>
+# Kaushal Gohil
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+MySQL+%7C+Sequelize;Bridging+Legacy+AngularJS+%26+Modern+React;Exploring+SQL+%2B+AI-driven+Dev+Workflows" alt="Typing SVG" />
+Full stack developer in Surat, India. I build web apps with React, Angular and Node.js, and tools that put AI to practical use. Currently at Appgambit, working on multi-step cash-transfer workflows with MySQL, role-based access and audit trails.
 
-</div>
+**[Portfolio](https://www.0xkaushal.dev/)** · **[Services and pricing](https://www.0xkaushal.dev/services/)** · **[LinkedIn](https://www.linkedin.com/in/kaushal-gohil-242362224/)** · **[Contact](https://www.0xkaushal.dev/#contact)**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=frontend-dev-kaushal&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="profile views"/>
-  <a href="https://twitter.com/i_kaushal_gohil"><img src="https://img.shields.io/twitter/follow/i_kaushal_gohil?logo=twitter&style=for-the-badge&color=0EA5E9" alt="twitter"/></a>
-  <a href="mailto:gohilkaushal16@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
-</p>
+## Selected work
 
----
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[PaisaFlow](https://github.com/FRONTEND-DEV-KAUSHAL/paisaflow)** | Self-hosted expense tracker for India. Reads bank, UPI and card alerts from Gmail every night and keeps the ledger for you. | Next.js, Supabase, Gemini, Inngest |
+| **[E-Wardrobe MCP Server](https://github.com/FRONTEND-DEV-KAUSHAL/E-wardrobe-MCP-server)** | Lets Claude, ChatGPT or any MCP client suggest outfits from clothes you own. | TypeScript, MCP, Cloudflare Workers, D1 |
+| **[SQL Visualizer](https://github.com/FRONTEND-DEV-KAUSHAL/sql_visulizer)** · [live](https://sql-visulizer-red.vercel.app/) | Turns a SQL query into an interactive graph of its steps. | React, TypeScript, React Flow |
+| **[Workout Coach](https://github.com/FRONTEND-DEV-KAUSHAL/pushup-coach)** | Counts reps and checks your form through the camera. Video never leaves the device. | JavaScript, MediaPipe |
+| **[Voyager AI](https://voyager-ai-weld.vercel.app/)** · live | Plans travel itineraries with AI and maps the route. | Next.js, OpenRouter, Leaflet |
 
-### 🚀 About Me
+## What I work with
 
-```yaml
-role: Full Stack Developer @ AppGambit
-scope:
-  frontend: [React, AngularJS]
-  backend:  [Node.js, Sequelize, MySQL]
-  devops:   [Deployment Pipelines, Branch Management]
-  al:       [RAG, skills, MCP]
-currently_learning: DSA
-interests:
-  - AI tools, agents & productivity automation
-  - System design & DSA
-  - Structured decision-making frameworks
-  - Building sellable SaaS products
-fun_fact: "I think I'm funny and dedicated 😄"
-```
+**Frontend:** React, Next.js, Angular, TypeScript, Tailwind CSS<br>
+**Backend:** Node.js, Express, Sequelize, MySQL, MongoDB<br>
+**AI in products:** LLM integration, RAG, MCP servers<br>
+**AI coding tools:** Claude Code, Gemini, Codex
 
-<div align="center">
-<img src="https://render.gitanimals.org/farms/FRONTEND-DEV-KAUSHAL" width="600" height="300" alt="gitanimals farm"/>
-</div>
+## Need a website or custom software?
 
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,nodejs,express,mysql,mongodb,js,ts,html,css,sass,tailwind,bootstrap,figma,git,firebase&perline=8" />
-</p>
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/frontend-dev-kaushal?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="followers"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/frontend-dev-kaushal&label=Public%20Repos&query=$.public_repos&color=0EA5E9&style=for-the-badge&logo=github" alt="public repos"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/frontend-dev-kaushal&label=Public%20Gists&query=$.public_gists&color=6366f1&style=for-the-badge&logo=github" alt="public gists"/>
-</p>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=frontend-dev-kaushal&theme=tokyonight&hide_border=true" width="60%"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frontend-dev-kaushal&theme=tokyo-night&hide_border=true" width="90%"/>
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/FRONTEND-DEV-KAUSHAL/FRONTEND-DEV-KAUSHAL/output/github-snake.svg" width="90%"/>
-</picture>
-</div>
-
----
-
-### 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://twitter.com/i_kaushal_gohil" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/kaushal-gohil" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://instagram.com/i_kaushal_gohil" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://fb.com/kaushal.gohil" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%"/>
+I also take on business websites and custom software. [See plans, prices and two sample sites](https://www.0xkaushal.dev/services/).
